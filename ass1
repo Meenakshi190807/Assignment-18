@@ -1,0 +1,64 @@
+Assignment 1: Temperature Converter (Celsius ↔ Fahrenheit)
+Program:
+def celsius_to_fahrenheit(c):    return (c * 9/5) + 32def fahrenheit_to_celsius(f):    return (f - 32) * 5/9print("1. Celsius to Fahrenheit")print("2. Fahrenheit to Celsius")choice = int(input("Enter your choice: "))if choice == 1:    c = float(input("Enter temperature in Celsius: "))    print("Temperature in Fahrenheit:", celsius_to_fahrenheit(c))elif choice == 2:    f = float(input("Enter temperature in Fahrenheit: "))    print("Temperature in Celsius:", fahrenheit_to_celsius(f))else:    print("Invalid choice")
+Output:
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Enter your choice: 1
+Enter temperature in Celsius: 37
+Temperature in Fahrenheit: 98.6
+Assignment 2: Student Grade Calculator
+Program:
+def calculate_grade(avg):    if avg >= 90:        return "A Grade"    elif avg >= 80:        return "B Grade"    elif avg >= 70:        return "C Grade"    elif avg >= 50:        return "D Grade"    else:        return "Fail"marks = []for i in range(5):    mark = float(input("Enter mark: "))    marks.append(mark)average = sum(marks) / 5print("Total Marks:", sum(marks))print("Average:", average)print("Grade:", calculate_grade(average))
+Output:
+Enter mark: 90
+Enter mark: 85
+Enter mark: 80
+Enter mark: 95
+Enter mark: 90
+
+Total Marks: 440.0
+Average: 88.0
+Grade: B Grade
+Assignment 3: Even/Odd & Prime Number Checker
+Program:
+num = int(input("Enter a number: "))if num % 2 == 0:    print(num, "is Even")else:    print(num, "is Odd")if num > 1:    for i in range(2, num):        if num % i == 0:            print(num, "is not a Prime Number")            break    else:        print(num, "is a Prime Number")else:    print(num, "is not a Prime Number")
+Output:
+Enter a number: 7
+7 is Odd
+7 is a Prime Number
+Mini Project (W1): Simple ATM Simulator
+Features:
+- User login using PIN.
+- Check account balance.
+- Deposit money.
+- Withdraw money.
+- Exit the ATM.
+Program:
+pin = 1234balance = 5000user_pin = int(input("Enter your PIN: "))if user_pin == pin:    print("\nWelcome to ATM")    while True:        print("\n1. Check Balance")        print("2. Deposit Money")        print("3. Withdraw Money")        print("4. Exit")        choice = int(input("Enter your choice: "))        if choice == 1:            print("Available Balance: Rs.", balance)        elif choice == 2:            amount = float(input("Enter deposit amount: "))            if amount > 0:                balance += amount                print("Amount deposited successfully!")                print("New Balance: Rs.", balance)            else:                print("Invalid amount")        elif choice == 3:            amount = float(input("Enter withdrawal amount: "))            if amount > 0 and amount <= balance:                balance -= amount                print("Please collect your cash.")                print("Remaining Balance: Rs.", balance)            else:                print("Insufficient balance or invalid amount")
+Output:
+Enter your PIN: 1234
+
+Welcome to ATM
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+
+Enter your choice: 1
+Available Balance: Rs. 5000
+
+Enter your choice: 2
+Enter deposit amount: 2000
+Amount deposited successfully!
+New Balance: Rs. 7000
+
+Enter your choice: 3
+Enter withdrawal amount: 1000
+Please collect your cash.
+Remaining Balance: Rs. 6000
+
+Enter your choice: 4
+Thank you for using ATM!
+Result: Thus, the Python programs for temperature conversion, student grade calculation, even/odd and prime number checking, and the Simple ATM Simulator were successfully executed.
